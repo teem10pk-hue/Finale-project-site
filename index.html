@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Final Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <div class="video-container">
+        <video src="images/Dust.mp4" autoplay loop muted></video>
+    </div>
+    <div class="menu" id="sideMenu">
+        <a href="#o-nas">About Us</a>
+        <a href="#chem-zanimaemsya">What We Do</a>
+        <a href="#h2-id-proekti">Our Projects</a>
+        <a href="#h2-id-form-cv">Contact Us</a>
+    </div>
+    <div class="preview">
+        <h2>Welcome to My Website</h2>
+        <p>This website tells the story of FromSoftware</p>
+        <a href="#o-nas">
+            <button class="uznat">Learn More About the Company</button>
+        </a>
+    </div>
+    <h2 class="o-nas" id="o-nas">About Us</h2>
+    <div class="history">
+        <h2 class="h2-history">Our History</h2> 
+        <p class="p-history">FromSoftware was founded in 1986, but true success came with the creation of dark RPGs. The studio's first fame was brought by King’s Field (1994), and later — the Armored Core series. In 2009, Demon’s Souls, under the direction of Hidetaka Miyazaki, laid the foundation for the Souls genre. Today, after hits like Bloodborne, Sekiro, and Elden Ring, the company remains a symbol of challenging games where victory is achieved through overcoming.</p>
+        <img src="Logo.png" alt="Logo">
+    </div>
+    <div class="gen-dir">
+        <h2 class="h2-gen-dir">CEO</h2>
+        <p class="p-gen-dir">Hidetaka Miyazaki joined FromSoftware in 2004. Starting as a junior designer, he became the president of the company by 2014. His unique vision of complex and atmospheric worlds has turned the studio into a cult developer.</p>
+        <img  class="director" src="gen-dir.png" alt="gen-dir">
+    </div>
+    <div class="komanda">
+        <h2 class="h2-komanda">Our Team</h2>
+        <p class="p-komanda">FromSoftware maintains a horizontal structure: any employee's ideas can influence the final game. A small staff allows for maintaining the highest quality and a unique "handwriting." Designers, artists, and composers work as a single mechanism, creating worlds they believe in themselves.</p>
+        <img src="komanda.png" alt="komanda">
+    </div>
+    <div class="office">
+        <div class="office-text">
+            <h2 class="h2-office">Our Office</h2>
+            <p class="p-office">FromSoftware's headquarters is located in Tokyo, Shibuya district. This is the place where legendary worlds are born.</p>
+            <button id="openMap" class="uznat">Show on Map</button>
+        </div>
+    </div>
+    <div id="mapModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">close</span>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7477988424006!2d139.7124444!3d35.6585805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b5ec63579f1%3A0x6b7720275817d9!2sFromSoftware%20Inc.!5e0!3m2!1sru!2sjp!4v1700000000000" 
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+    <h2 class="chem-zanimaemsya" id="chem-zanimaemsya">What We Do</h2>
+    <div class="razrabotka">
+        <h2 class="h2-razrabotka">Action-RPG Development</h2>
+        <h3 class="h1-razrabotka-1">1. Creating Deep Worlds</h3>
+        <p class="p1-razrabotka-1">The story is told through the environment rather than dialogue. Locations are connected into a seamless space, and every detail creates an atmosphere of decay and solitude.</p>
+        <h3 class="h1-razrabotka-2">2. Unique Combat System</h3>
+        <p class="p1-razrabotka-2">The system requires thoughtful stamina management. Victory depends on studying the enemy and choosing the right moment for a counterattack, not just "leveling up."</p>
+        <h3 class="h1-razrabotka-3">3. Environmental Storytelling</h3>
+        <p class="p1-razrabotka-3">Players piece together the world's history themselves through details: item descriptions, enemy placement, and architecture. The world becomes the main storyteller.</p>
+    </div>
+    <div class="brend">
+        <h2 class="h2-brend">Global Brand Collaboration</h2>
+        <p class="p-brend">A prime example of successful collaboration is Elden Ring, created with the participation of George R.R. Martin. The studio doesn't copy Western standards but reimagines them through Japanese aesthetics and philosophy. This transforms familiar settings into unique, mysterious worlds.</p>
+    </div>
+    <h2 class="h2-proekti" id="h2-id-proekti">Our Projects</h2>
+    <h2 class="section_title">Soulslike Series</h2>
+    <div class="gallery_container" id="soulslike">
+        <button class="NavButton prevButton">❮</button>
+        <div class="gallery">
+            <div class="gallery_item">
+                <img src="demons_souls.jpg" alt="Demon's Souls" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Demon's Souls</h3>
+                    <p class="caption_text">The progenitor of the genre and the foundations of hardcore gameplay.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ds1.jpg" alt="Dark Souls" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Dark Souls I</h3>
+                    <p class="caption_text">The legendary seamless world and the story of Lordran.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ds2.jpg" alt="Dark Souls 2" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Dark Souls II</h3>
+                    <p class="caption_text">Experiments with mechanics and a massive journey through Drangleic.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="bloodborne.png" alt="Bloodborne" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Bloodborne</h3>
+                    <p class="caption_text">Gothic horror and an aggressive combat system.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ds3.jpg" alt="Dark Souls 3" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Dark Souls III</h3>
+                    <p class="caption_text">The finale of the Age of Fire with incredible boss dynamics.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="elden_ring.jpg" alt="Elden Ring" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Elden Ring</h3>
+                    <p class="caption_text">An epic open world created with the participation of George R.R. Martin.</p>
+                </div>
+            </div>
+        </div>
+        <button class="NavButton nextButton">❯</button>
+    </div>
+    <h2 class="section_title">Armored Core Anthology</h2>
+    <div class="gallery_container" id="armored_core">
+        <button class="NavButton prevButton">❮</button>
+        <div class="gallery">
+            <div class="gallery_item">
+                <img src="ac1.jpg" alt="Armored Core 1" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Armored Core (1997)</h3>
+                    <p class="caption_text">The first entry: the birth of deep mech customization.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ac2.jpg" alt="Armored Core 2" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Armored Core 2</h3>
+                    <p class="caption_text">Transition to a new console generation and battles on Mars.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ac3.jpg" alt="Armored Core 3" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Armored Core 3</h3>
+                    <p class="caption_text">Return to roots and the defense of the underground city.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ac4.jpg" alt="Armored Core 4" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Armored Core 4</h3>
+                    <p class="caption_text">Hidetaka Miyazaki's debut as a director and a faster combat pace.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ac5.jpg" alt="Armored Core 5" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Armored Core V</h3>
+                    <p class="caption_text">Emphasis on tactical interaction and team battles.</p>
+                </div>
+            </div>
+            <div class="gallery_item">
+                <img src="ac6.jpg" alt="Armored Core 6" class="gallery_image">
+                <div class="image_caption">
+                    <h3 class="caption_title">Armored Core VI: Fires of Rubicon</h3>
+                    <p class="caption_text">A triumphant return of the series after 10 years.</p>
+                </div>
+            </div>
+        </div>
+        <button class="NavButton nextButton">❯</button>
+    </div>
+    <h2 class="h2-forma-cv" id="h2-id-form-cv">Contact Form</h2>
+    <div class="feedback-form">
+        <h3>Contact Form</h3>
+        <form id="contactForm">
+            <input type="text" id="userName" placeholder="Your Name" required>
+            <input type="email" id="userEmail" placeholder="Your Email" required>
+            <textarea id="userMessage" rows="5" placeholder="Write in any language, I'll use Yandex Translator anyway" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <div id="formStatus" class="form-status"></div>
+    </div>
+    <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#o-nas">About Company</a></li>
+                <li><a href="#chem-zanimaemsya">What We Do</a></li>
+                <li><a href="#h2-id-proekti">Our Projects</a></li>
+                <li><a href="#h2-id-form-cv">Contact Form</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>For Users</h4>
+            <ul>
+                <li><a href="#h2-id-form-cv">Feedback</a></li>
+                <li><a href="#o-nas">History of Development</a></li>
+                <li><a href="#soulslike">Souls Series</a></li>
+                <li><a href="#armored_core">Armored Core Series</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Social Media:</h4>
+            <div class="social-links">
+                <a href="https://github.com/teem10pk-hue">GitHub</a>
+                <a href="https://steamcommunity.com/id/SenkoWarrior/">Steam</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>©2026 All rights reserved</p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
